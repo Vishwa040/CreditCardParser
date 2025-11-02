@@ -1,0 +1,6 @@
+billing_cycle,payment_due_date,total_balance,num_transactions,provider,file
+01/05/2025 to 31/05/2025,15/06/2025,"7,450.25",3,Amex,amex_mock.pdf
+10/06/2025 to 09/07/2025,20/07/2025,"15,000.00",2,CapitalOne,capitalone_mock.pdf
+01/06/2025 to 30/06/2025,10/07/2025,"1,234.56",4,Chase,chase_mock.pdf
+15/05/2025 to 14/06/2025,05/07/2025,"2,500.00",3,Citi,citi_mock.pdf
+01/07/2025 to 31/07/2025,12/08/2025,"2,999.00",3,Discover,discover_mock.pdf

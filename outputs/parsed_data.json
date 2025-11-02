@@ -1,0 +1,42 @@
+[
+    {
+        "billing_cycle": "01/05/2025 to 31/05/2025",
+        "payment_due_date": "15/06/2025",
+        "total_balance": "7,450.25",
+        "num_transactions": 3,
+        "provider": "Amex",
+        "file": "amex_mock.pdf"
+    },
+    {
+        "billing_cycle": "10/06/2025 to 09/07/2025",
+        "payment_due_date": "20/07/2025",
+        "total_balance": "15,000.00",
+        "num_transactions": 2,
+        "provider": "CapitalOne",
+        "file": "capitalone_mock.pdf"
+    },
+    {
+        "billing_cycle": "01/06/2025 to 30/06/2025",
+        "payment_due_date": "10/07/2025",
+        "total_balance": "1,234.56",
+        "num_transactions": 4,
+        "provider": "Chase",
+        "file": "chase_mock.pdf"
+    },
+    {
+        "billing_cycle": "15/05/2025 to 14/06/2025",
+        "payment_due_date": "05/07/2025",
+        "total_balance": "2,500.00",
+        "num_transactions": 3,
+        "provider": "Citi",
+        "file": "citi_mock.pdf"
+    },
+    {
+        "billing_cycle": "01/07/2025 to 31/07/2025",
+        "payment_due_date": "12/08/2025",
+        "total_balance": "2,999.00",
+        "num_transactions": 3,
+        "provider": "Discover",
+        "file": "discover_mock.pdf"
+    }
+]
